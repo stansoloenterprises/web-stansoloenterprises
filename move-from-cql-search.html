@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving from CQL Search in Confluence · Stan Solo</title>
+  <meta name="description" content="How to find every Confluence page that uses the CQL Search macro, choose a replacement, and move safely before Atlassian ends Connect support on 31 January 2027.">
+  <link rel="canonical" href="https://stansoloenterprises.com/move-from-cql-search.html">
+  <link rel="icon" href="img/symbol.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Stan Solo home"><img class="symbol" src="img/symbol.svg" alt=""><img class="wordmark" src="img/wordmark.svg" alt="Stan Solo"></a>
+    <nav class="nav" aria-label="Main"><a href="query-tables.html">Query Tables</a><a href="support.html">Support</a></nav>
+  </div></header>
+
+  <main id="main" class="wrap doc">
+    <h1>Moving from CQL Search</h1>
+    <p class="updated">Last updated: 31 December 2026</p>
+    <p>CQL Search puts a live list of Confluence content on a page. It is built on Connect, Atlassian's older app platform, and Atlassian <a href="https://community.developer.atlassian.com/t/connect-end-of-support-extended-to-january-31-2027/102002">ends support for Connect on 31 January 2027</a>. Its <a href="https://marketplace.atlassian.com/apps/1213090/cql-search">Marketplace listing</a> showed version 1.1.3-AC, from July 2024, as the latest on 31 December 2026.</p>
+    <h2>What happens on 31 January 2027?</h2>
+    <p>Tables will not necessarily stop that day. Atlassian describes the date as the start of end of support, not a shutdown. After it, a change in Confluence can break a Connect app without a fix from Atlassian. Check the listing first: if the vendor releases a version for Forge, Atlassian's current platform, you may not need to move at all.</p>
+    <h2>1. Find the pages</h2>
+    <p>While signed in, open this address with your own site name. It lists the pages you can see that use the macro:</p>
+    <p><code>https://your-site.atlassian.net/wiki/rest/api/search?cql=macro="cql-query"&amp;limit=100</code></p>
+    <p>An administrator may see more pages than you. Pages you have no access to will not appear.</p>
+    <h2>2. Save the queries</h2>
+    <p>Each query is stored inside its macro. Copy the queries, the number of results and the columns into one page while the old tables still open.</p>
+    <h2>3. Choose a replacement</h2>
+    <ul>
+      <li><strong>A plain list by label:</strong> try Confluence's own <a href="https://support.atlassian.com/confluence-cloud/docs/insert-the-filter-by-label-macro/">filter by label macro</a>. It is free and updates itself.</li>
+      <li><strong>A simple table by label:</strong> Confluence also has a <a href="https://support.atlassian.com/confluence-cloud/docs/insert-the-content-report-table-macro/">content report table</a>.</li>
+      <li><strong>Your own CQL, chosen columns, or dates such as "in the last 30 days":</strong> use an app built on Forge. CQL is Confluence's own query language, so the same query should work in any app that accepts it.</li>
+    </ul>
+    <h2>4. Move and check</h2>
+    <p>Change one page first. Compare the old and new results as two different people, because each reader should see only what they have access to. Then do the rest. Confluence keeps the earlier version of every page you change.</p>
+    <h2>How Query Tables helps</h2>
+    <p>We make <a href="query-tables.html">Query Tables</a>, so weigh this part accordingly. Its Migration Center finds the pages and blog posts, runs each old query before changing anything, and replaces only the macro. It keeps the query, page size and columns. You can undo one page or all of them, as long as nobody has edited the page since. It is free for up to 10 users.</p>
+    <!-- Remove this line when the listing is live (README). -->
+    <p>Query Tables is not on the Atlassian Marketplace yet. <a href="support.html">Ask us</a> if you have questions before then.</p>
+    <p>See also: <a href="find-outdated-pages.html">Find pages nobody has updated in 6 months</a>.</p>
+    <p class="updated">CQL Search is another company's app. We are not connected with its maker or with Atlassian.</p>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div class="sig"><a href="index.html"><img src="img/wordmark-enterprises.svg" alt="Stan Solo Enterprises"></a><p>Stan Solo — independent software by Stanisław Peryt, Poland. NIP: 5213532769.</p></div><nav aria-label="Legal"><a href="guide.html">User guide</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></footer>
+</body>
+</html>
