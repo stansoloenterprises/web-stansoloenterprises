@@ -35,12 +35,14 @@
     <ul>
       <li><strong>Saved queries:</strong> name, description, query, display settings, and the Atlassian account ID of the person who saved it.</li>
       <li><strong>Recent queries:</strong> each person's last 20 queries, visible only to them.</li>
-      <li><strong>"What changed" snapshots:</strong> for each reader and table, the IDs of matching pages and daily counts, so the table can show what is new. Visible only to that reader.</li>
+      <li><strong>"What changed" snapshots:</strong> for each reader and table, the table's query, the IDs of matching pages and daily counts, so the table can show what is new. Visible only to that reader.</li>
       <li><strong>Migration history:</strong> which pages were migrated, page versions, by whom and when, so changes can be undone.</li>
-      <li><strong>Table health:</strong> for each table, the page ID, space key, query and whether it last ran successfully.</li>
+      <li><strong>Table health:</strong> for each table, the page ID, space key, query, whether it last ran successfully and any error message.</li>
+      <li><strong>Repairs and scans:</strong> when a broken query is repaired, the old and new query, page versions, by whom and when. For admins, the last migration scan (page titles, links and queries).</li>
+      <li><strong>Site size:</strong> the number of people on the site, to tell whether it is in the free tier.</li>
       <li><strong>AI usage counters:</strong> the number of AI requests this month for your site, and short-lived per-person timestamps for rate limiting.</li>
     </ul>
-    <p>The app stores Atlassian account IDs, never names or email addresses. Once a week it reports those IDs to Atlassian, as Atlassian's privacy rules require. When an Atlassian account is closed, the app deletes that person's own data and removes their ID from shared records.</p>
+    <p>The app stores Atlassian account IDs. It does not add names or email addresses, but a query you write can itself contain a person's name or ID. Once a week it reports those IDs to Atlassian, as Atlassian's privacy rules require. When an Atlassian account is closed, the app deletes that person's own data and removes their ID from shared records. It is not removed from the text of queries people wrote.</p>
     <p>The app does not store page content. Results are read live, as the person viewing them, so everyone sees only what they are allowed to see.</p>
 
     <h2>AI features</h2>
