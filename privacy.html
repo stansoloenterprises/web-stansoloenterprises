@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Stan Solo</title>
+  <link rel="icon" href="img/symbol.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Stan Solo home"><img class="symbol" src="img/symbol.svg" alt=""><img class="wordmark" src="img/wordmark.svg" alt="Stan Solo"></a>
+    <nav class="nav" aria-label="Main"><a href="query-tables.html">Query Tables</a><a href="support.html">Support</a></nav>
+  </div></header>
+
+  <main id="main" class="wrap doc">
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated: 31 December 2026</p>
+
+    <h2>Who we are</h2>
+    <p>Stan Solo is a software brand operated by Stanisław Peryt, a sole proprietor registered in the Polish business register (CEIDG), NIP 5213532769, Poland. Contact: <a href="mailto:privacy@stansoloenterprises.com">privacy@stansoloenterprises.com</a>.</p>
+    <p>This policy covers this website and our apps for Atlassian Confluence, starting with Query Tables for Confluence.</p>
+
+    <h2>This website</h2>
+    <p>This website uses no cookies, analytics or tracking. Our hosting provider may keep standard server logs (such as IP address and time of request) for security, for a short period. If you email us, we use your message and address only to answer you and keep them as long as needed for that conversation and our legal obligations.</p>
+
+    <h2>Query Tables: where your data lives</h2>
+    <p>Query Tables runs on Atlassian's Forge platform and qualifies for "Runs on Atlassian". The app runs inside Atlassian's cloud and stores its data in your site's Forge storage, hosted by Atlassian. The app sends no data to servers of ours, and we cannot see your Confluence content. AI requests are processed by Atlassian's AI provider, as described under "AI features". Through Atlassian's developer tools we can see technical logs (such as errors, timings and AI token counts) and usage totals per site, which we use to run and fix the app and control its costs.</p>
+
+    <h2>What the app stores</h2>
+    <ul>
+      <li><strong>Saved queries:</strong> name, description, query, display settings, and the Atlassian account ID of the person who saved it.</li>
+      <li><strong>Recent queries:</strong> each person's last 20 queries, visible only to them.</li>
+      <li><strong>"What changed" snapshots:</strong> for each reader and table, the IDs of matching pages and daily counts, so the table can show what is new. Visible only to that reader.</li>
+      <li><strong>Migration history:</strong> which pages were migrated, page versions, by whom and when, so changes can be undone.</li>
+      <li><strong>Table health:</strong> for each table, the page ID, space key, query and whether it last ran successfully.</li>
+      <li><strong>AI usage counters:</strong> the number of AI requests this month for your site, and short-lived per-person timestamps for rate limiting.</li>
+    </ul>
+    <p>The app does not store page content. Results are read live, as the person viewing them, so everyone sees only what they are allowed to see.</p>
+
+    <h2>AI features</h2>
+    <p>"Describe what to show" turns a sentence into a Confluence query (CQL), and "Fix with AI" repairs a broken query. These run on Anthropic Claude models that Atlassian provides through Forge LLMs, hosted on AWS Bedrock.</p>
+    <p>The AI receives only: the sentence typed, the names and keys of spaces the person can see, label names used on the site, and today's date. It never receives page content, comments or attachments. It returns a query, which the app checks by running it as the person before showing it.</p>
+    <p>Admins can switch AI off for the whole site (Confluence administration → Query Tables → AI). We do not use requests to train models. <a href="https://www.atlassian.com/trust/ai/transparency">Atlassian states</a> that Forge LLM prompts and responses are not stored by any model provider, are not used to improve any large language model, and are used only to fulfil the request.</p>
+    <p><strong>Location:</strong> AI requests are currently processed in the United States, whatever data residency your site uses. If that does not suit your organisation, switch AI off; everything else in the app works without it.</p>
+
+    <h2>Roles under GDPR</h2>
+    <p><strong>Data in your Confluence site:</strong> your organisation is the controller. It decides who uses the app and what is saved in it. Where we process personal data for your organisation, we act as its processor and only to provide, secure and support the app. Atlassian hosts the data.</p>
+    <p><strong>This website, email and support:</strong> we are the controller. We use your details to answer you, provide support and meet legal obligations. The legal basis is our contract with you, our legitimate interest in answering messages and keeping our services secure, or a legal obligation.</p>
+    <p>If your organisation needs a data processing agreement, write to <a href="mailto:privacy@stansoloenterprises.com">privacy@stansoloenterprises.com</a>.</p>
+
+    <h2>Data residency and retention</h2>
+    <p>Forge storage follows Atlassian's data residency settings for your site. When the app is uninstalled, Atlassian keeps its stored data for 28 days and then deletes it. Reinstalling the app does not bring the old data back. AI requests are not covered by data residency (see "AI features").</p>
+
+    <h2>Your rights</h2>
+    <p>If you are in the EU, you have rights of access, rectification, erasure, restriction, portability and objection, and you may complain to the Polish supervisory authority (Prezes Urzędu Ochrony Danych Osobowych, uodo.gov.pl). For data inside your Confluence site, contact your site administrator first; we will help where we can.</p>
+
+    <h2>Changes</h2>
+    <p>We will update this page when something changes and note the date above.</p>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div class="sig"><a href="index.html"><img src="img/wordmark-enterprises.svg" alt="Stan Solo Enterprises"></a><p>Stan Solo — independent software by Stanisław Peryt, Poland. NIP: 5213532769.</p></div><nav aria-label="Legal"><a href="guide.html">User guide</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></footer>
+</body>
+</html>

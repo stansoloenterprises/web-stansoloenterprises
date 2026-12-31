@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security · Stan Solo</title>
+  <link rel="icon" href="img/symbol.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Stan Solo home"><img class="symbol" src="img/symbol.svg" alt=""><img class="wordmark" src="img/wordmark.svg" alt="Stan Solo"></a>
+    <nav class="nav" aria-label="Main"><a href="query-tables.html">Query Tables</a><a href="support.html">Support</a></nav>
+  </div></header>
+
+  <main id="main" class="wrap doc">
+    <h1>Security</h1>
+    <p class="updated">Last updated: 31 December 2026</p>
+    <h2>How Query Tables is built</h2>
+    <ul>
+      <li>The app runs on Atlassian's Forge platform. We operate no servers for it, and it sends no data to servers of ours.</li>
+      <li>Searches and page changes run as the signed-in person, so Confluence's own permissions apply.</li>
+      <li>A weekly health check runs as the app. It records only whether each table's query works, not its results.</li>
+      <li>Administration tools check that the person is a Confluence administrator.</li>
+      <li>The app does not store page content and never asks for passwords or API tokens.</li>
+    </ul>
+    <p>Our <a href="privacy.html">privacy policy</a> lists what the app stores and how AI features work.</p>
+    <h2>Report a vulnerability</h2>
+    <p>Email <a href="mailto:security@stansoloenterprises.com">security@stansoloenterprises.com</a> with the steps to reproduce the problem and its likely impact. Please do not include customer data. We aim to acknowledge reports within two business days.</p>
+    <p>Please give us a reasonable time to fix the problem before you publish it, and test only on sites you own or have permission to use.</p>
+    <h2>If there is an incident</h2>
+    <p>We investigate, contain the problem and release a fix. We report security incidents to Atlassian and tell affected customers what happened, what data was involved and what they need to do.</p>
+    <h2>Updates</h2>
+    <p>We check the app's dependencies for known vulnerabilities and handle fixes under Atlassian's security bug fix policy for Marketplace apps.</p>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div class="sig"><a href="index.html"><img src="img/wordmark-enterprises.svg" alt="Stan Solo Enterprises"></a><p>Stan Solo — independent software by Stanisław Peryt, Poland. NIP: 5213532769.</p></div><nav aria-label="Legal"><a href="guide.html">User guide</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></footer>
+</body>
+</html>
