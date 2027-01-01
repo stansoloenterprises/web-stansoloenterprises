@@ -19,7 +19,7 @@
 
   <main id="main" class="wrap doc">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 31 December 2026</p>
+    <p class="updated">Last updated: 1 January 2027</p>
 
     <h2>Who we are</h2>
     <p>Stan Solo is a software brand operated by Stanisław Peryt, a sole proprietor registered in the Polish business register (CEIDG), NIP 5213532769, Poland. Contact: <a href="mailto:privacy@stansoloenterprises.com">privacy@stansoloenterprises.com</a>.</p>
@@ -47,7 +47,7 @@
 
     <h2>AI features</h2>
     <p>"Describe what to show" turns a sentence into a Confluence query (CQL), and "Fix with AI" repairs a broken query. These run on Anthropic Claude models that Atlassian provides through Forge LLMs, hosted on AWS Bedrock.</p>
-    <p>The AI receives only: the sentence typed, the names and keys of spaces the person can see, label names used on the site, and today's date. It never receives page content, comments or attachments. It returns a query, which the app checks by running it as the person before showing it.</p>
+    <p>The AI receives only: the sentence typed, the names and keys of spaces the person can see, the key of the space the table is in, label names used on the site, and today's date. When it repairs a query, or retries one that Confluence rejected, it also receives that query and Confluence's error message. It never receives page content, comments or attachments. It returns a query, which the app checks by running it as the person before showing it.</p>
     <p>Admins can switch AI off for the whole site (Confluence administration → Query Tables → AI). We do not use requests to train models. <a href="https://www.atlassian.com/trust/ai/transparency">Atlassian states</a> that Forge LLM prompts and responses are not stored by any model provider, are not used to improve any large language model, and are used only to fulfil the request.</p>
     <p><strong>Location:</strong> AI requests are currently processed in the United States, whatever data residency your site uses. If that does not suit your organisation, switch AI off; everything else in the app works without it.</p>
 
